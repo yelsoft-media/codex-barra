@@ -1,0 +1,15 @@
+**/bin/
+**/obj/
+artifacts/
+.vs/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.zip
+*.log
+.env*
+auth.json
+preferences.json
+*-check.json
